@@ -150,6 +150,7 @@
 | [0283-move-zeroes](https://github.com/yudhishthir12/Leetcode/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/yudhishthir12/Leetcode/tree/master/0303-range-sum-query-immutable) |
 | [0349-intersection-of-two-arrays](https://github.com/yudhishthir12/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0435-non-overlapping-intervals](https://github.com/yudhishthir12/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0454-4sum-ii](https://github.com/yudhishthir12/Leetcode/tree/master/0454-4sum-ii) |
 | [0523-continuous-subarray-sum](https://github.com/yudhishthir12/Leetcode/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/yudhishthir12/Leetcode/tree/master/0525-contiguous-array) |
@@ -248,6 +249,7 @@
 | [0242-valid-anagram](https://github.com/yudhishthir12/Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/yudhishthir12/Leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/yudhishthir12/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0435-non-overlapping-intervals](https://github.com/yudhishthir12/Leetcode/tree/master/0435-non-overlapping-intervals) |
 ## Merge Sort
 |  |
 | ------- |
@@ -280,6 +282,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/yudhishthir12/Leetcode/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/yudhishthir12/Leetcode/tree/master/0053-maximum-subarray) |
+| [0435-non-overlapping-intervals](https://github.com/yudhishthir12/Leetcode/tree/master/0435-non-overlapping-intervals) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -322,6 +325,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/yudhishthir12/Leetcode/tree/master/0011-container-with-most-water) |
 | [0179-largest-number](https://github.com/yudhishthir12/Leetcode/tree/master/0179-largest-number) |
+| [0435-non-overlapping-intervals](https://github.com/yudhishthir12/Leetcode/tree/master/0435-non-overlapping-intervals) |
 ## Design
 |  |
 | ------- |
