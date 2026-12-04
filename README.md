@@ -128,6 +128,7 @@
 | [0049-group-anagrams](https://github.com/yudhishthir12/Leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/yudhishthir12/Leetcode/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/yudhishthir12/Leetcode/tree/master/0054-spiral-matrix) |
+| [0055-jump-game](https://github.com/yudhishthir12/Leetcode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/yudhishthir12/Leetcode/tree/master/0056-merge-intervals) |
 | [0059-spiral-matrix-ii](https://github.com/yudhishthir12/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/yudhishthir12/Leetcode/tree/master/0073-set-matrix-zeroes) |
@@ -282,6 +283,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/yudhishthir12/Leetcode/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/yudhishthir12/Leetcode/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/yudhishthir12/Leetcode/tree/master/0055-jump-game) |
 | [0435-non-overlapping-intervals](https://github.com/yudhishthir12/Leetcode/tree/master/0435-non-overlapping-intervals) |
 ## Depth-First Search
 |  |
@@ -324,6 +326,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/yudhishthir12/Leetcode/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/yudhishthir12/Leetcode/tree/master/0055-jump-game) |
 | [0179-largest-number](https://github.com/yudhishthir12/Leetcode/tree/master/0179-largest-number) |
 | [0435-non-overlapping-intervals](https://github.com/yudhishthir12/Leetcode/tree/master/0435-non-overlapping-intervals) |
 ## Design
