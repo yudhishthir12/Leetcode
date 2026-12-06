@@ -159,6 +159,7 @@
 | [0643-maximum-average-subarray-i](https://github.com/yudhishthir12/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/yudhishthir12/Leetcode/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/yudhishthir12/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0860-lemonade-change](https://github.com/yudhishthir12/Leetcode/tree/master/0860-lemonade-change) |
 | [0904-fruit-into-baskets](https://github.com/yudhishthir12/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/yudhishthir12/Leetcode/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/yudhishthir12/Leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -329,6 +330,7 @@
 | [0055-jump-game](https://github.com/yudhishthir12/Leetcode/tree/master/0055-jump-game) |
 | [0179-largest-number](https://github.com/yudhishthir12/Leetcode/tree/master/0179-largest-number) |
 | [0435-non-overlapping-intervals](https://github.com/yudhishthir12/Leetcode/tree/master/0435-non-overlapping-intervals) |
+| [0860-lemonade-change](https://github.com/yudhishthir12/Leetcode/tree/master/0860-lemonade-change) |
 ## Design
 |  |
 | ------- |
