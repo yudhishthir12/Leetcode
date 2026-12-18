@@ -124,6 +124,7 @@
 | [0035-search-insert-position](https://github.com/yudhishthir12/Leetcode/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/yudhishthir12/Leetcode/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/yudhishthir12/Leetcode/tree/master/0041-first-missing-positive) |
+| [0045-jump-game-ii](https://github.com/yudhishthir12/Leetcode/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/yudhishthir12/Leetcode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/yudhishthir12/Leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/yudhishthir12/Leetcode/tree/master/0053-maximum-subarray) |
@@ -284,6 +285,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/yudhishthir12/Leetcode/tree/master/0022-generate-parentheses) |
+| [0045-jump-game-ii](https://github.com/yudhishthir12/Leetcode/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/yudhishthir12/Leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/yudhishthir12/Leetcode/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/yudhishthir12/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -329,6 +331,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/yudhishthir12/Leetcode/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/yudhishthir12/Leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/yudhishthir12/Leetcode/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/yudhishthir12/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0179-largest-number](https://github.com/yudhishthir12/Leetcode/tree/master/0179-largest-number) |
